@@ -1,6 +1,7 @@
 import { validateSync, ValidationError } from 'class-validator';
 import { plainToInstance } from 'class-transformer';
 import { SmsDto } from '../dtos/notification/sender/sender-sms.dto';
+import { STRICT_VALIDATION_OPTIONS } from './validation-options';
 
 /**
  * Validates a SmsDto object using class-validator decorators.
@@ -10,7 +11,7 @@ import { SmsDto } from '../dtos/notification/sender/sender-sms.dto';
  */
 export function validateSmsDto(data: object): ValidationError[] {
   const dto = plainToInstance(SmsDto, data);
-  const errors = validateSync(dto);
+  const errors = validateSync(dto, STRICT_VALIDATION_OPTIONS);
 
   return errors;
 }
