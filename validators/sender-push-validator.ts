@@ -1,15 +1,15 @@
 import { validateSync, ValidationError } from 'class-validator';
 import { plainToInstance } from 'class-transformer';
-import { PushSenderDto } from '../dtos/notification/sender/sender-push.dto';
+import { PushDto } from '../dtos/notification/sender/sender-push.dto';
 
 /**
- * Validates a PushSenderDto object using class-validator decorators.
+ * Validates a PushDto object using class-validator decorators.
  *
- * @param data The object to validate as a PushSenderDto.
+ * @param data The object to validate as a PushDto.
  * @returns An array of validation errors, empty if validation succeeds.
  */
-export function validatePushSenderDto(data: object): ValidationError[] {
-  const dto = plainToInstance(PushSenderDto, data);
+export function validatePushDto(data: object): ValidationError[] {
+  const dto = plainToInstance(PushDto, data);
   const errors = validateSync(dto);
 
   return errors;

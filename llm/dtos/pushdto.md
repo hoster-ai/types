@@ -1,4 +1,4 @@
-# PushSenderDto
+# PushDto
 
 **Description:** DTO for push notification sender Used to define the details for sending a push notification
 
@@ -16,7 +16,7 @@ import { JSONSchema } from 'class-validator-jsonschema';
  * DTO for push notification sender
  * Used to define the details for sending a push notification
  */
-export class PushSenderDto {
+export class PushDto {
   /**
    * Unique identifier of the message
    * Length restriction from 1 to 255 characters

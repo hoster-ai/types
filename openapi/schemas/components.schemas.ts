@@ -1916,7 +1916,7 @@ export const ComponentsSchemas = {
     type: 'object',
     required: ['validatedAttributes', 'code', 'message'],
   },
-  EmailSenderDto: {
+  EmailDto: {
     properties: {
       fullName: {
         type: 'string',
@@ -1950,7 +1950,7 @@ export const ComponentsSchemas = {
     type: 'object',
     required: ['fullName', 'subject', 'message'],
   },
-  PushSenderDto: {
+  PushDto: {
     properties: {
       messageId: {
         minLength: 1,
@@ -1991,7 +1991,7 @@ export const ComponentsSchemas = {
     type: 'object',
     required: ['messageId', 'userId', 'title', 'message'],
   },
-  SmsSenderDto: {
+  SmsDto: {
     properties: {
       senderPhone: {
         type: 'string',
@@ -2088,7 +2088,7 @@ export const ComponentsSchemas = {
           {
             allOf: [
               {
-                $ref: '#/components/schemas/EmailSenderDto',
+                $ref: '#/components/schemas/EmailDto',
               },
               {
                 type: 'object',
@@ -2105,7 +2105,7 @@ export const ComponentsSchemas = {
           {
             allOf: [
               {
-                $ref: '#/components/schemas/PushSenderDto',
+                $ref: '#/components/schemas/PushDto',
               },
               {
                 type: 'object',
@@ -2122,7 +2122,7 @@ export const ComponentsSchemas = {
           {
             allOf: [
               {
-                $ref: '#/components/schemas/SmsSenderDto',
+                $ref: '#/components/schemas/SmsDto',
               },
               {
                 type: 'object',

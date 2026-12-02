@@ -1,7 +1,7 @@
 import 'reflect-metadata';
-import { validatePushSenderDto } from './sender-push-validator';
+import { validatePushDto } from './sender-push-validator';
 
-describe('PushSenderDto Validator', () => {
+describe('PushDto Validator', () => {
   it('should return no errors for valid DTO', () => {
     const validDto = {
       messageId: 'test-message-id',
@@ -10,7 +10,7 @@ describe('PushSenderDto Validator', () => {
       message: 'Test Message',
     };
 
-    const errors = validatePushSenderDto(validDto);
+    const errors = validatePushDto(validDto);
     expect(errors).toHaveLength(0);
   });
 
@@ -19,7 +19,7 @@ describe('PushSenderDto Validator', () => {
       // Missing all fields
     };
 
-    const errors = validatePushSenderDto(invalidDto);
+    const errors = validatePushDto(invalidDto);
     expect(errors.length).toBeGreaterThan(0);
     expect(errors.some((e) => e.property === 'messageId')).toBe(true);
     expect(errors.some((e) => e.property === 'userId')).toBe(true);
@@ -35,7 +35,7 @@ describe('PushSenderDto Validator', () => {
       message: 'a'.repeat(1001),
     };
 
-    const errors = validatePushSenderDto(invalidDto);
+    const errors = validatePushDto(invalidDto);
     expect(errors.length).toBeGreaterThan(0);
     expect(errors.some((e) => e.property === 'message')).toBe(true);
   });

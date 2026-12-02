@@ -185,7 +185,7 @@ This package includes validation functions that leverage `class-validator` to en
 
 - `validateNotificationRequestDto`: Validates the main notification request.
 - `validateEmailReceiverDto`, `validateSmsReceiverDto`, `validatePushReceiverDto`: Validators for notification receivers.
-- `validateEmailSenderDto`, `validateSmsSenderDto`, `validatePushSenderDto`: Validators for notification senders.
+- `validateEmailDto`, `validateSmsDto`, `validatePushDto`: Validators for notification senders.
 
 **Invoice Validators:**
 

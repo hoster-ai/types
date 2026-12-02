@@ -1,8 +1,8 @@
 import 'reflect-metadata';
 import 'reflect-metadata';
-import { validateEmailSenderDto } from './sender-email-validator';
+import { validateEmailDto } from './sender-email-validator';
 
-describe('EmailSenderDto Validator', () => {
+describe('EmailDto Validator', () => {
   it('should return no errors for valid DTO', () => {
     const validDto = {
       fullName: 'Test Sender',
@@ -10,7 +10,7 @@ describe('EmailSenderDto Validator', () => {
       message: 'Test Message',
     };
 
-    const errors = validateEmailSenderDto(validDto);
+    const errors = validateEmailDto(validDto);
     expect(errors).toHaveLength(0);
   });
 
@@ -19,7 +19,7 @@ describe('EmailSenderDto Validator', () => {
       // Missing all fields
     };
 
-    const errors = validateEmailSenderDto(invalidDto);
+    const errors = validateEmailDto(invalidDto);
     expect(errors.length).toBeGreaterThan(0);
     expect(errors.some((e) => e.property === 'fullName')).toBe(true);
     expect(errors.some((e) => e.property === 'subject')).toBe(true);
@@ -33,7 +33,7 @@ describe('EmailSenderDto Validator', () => {
       message: 'a'.repeat(50001),
     };
 
-    const errors = validateEmailSenderDto(invalidDto);
+    const errors = validateEmailDto(invalidDto);
     expect(errors.length).toBeGreaterThan(0);
     expect(errors.some((e) => e.property === 'message')).toBe(true);
   });
@@ -51,7 +51,7 @@ describe('EmailSenderDto Validator', () => {
       ],
     };
 
-    const errors = validateEmailSenderDto(validDto);
+    const errors = validateEmailDto(validDto);
     expect(errors).toHaveLength(0);
   });
 
@@ -63,7 +63,7 @@ describe('EmailSenderDto Validator', () => {
       attachments: 'not-an-array',
     };
 
-    const errors = validateEmailSenderDto(invalidDto);
+    const errors = validateEmailDto(invalidDto);
     expect(errors.length).toBeGreaterThan(0);
     expect(errors.some((e) => e.property === 'attachments')).toBe(true);
   });

@@ -14,7 +14,7 @@ import { JSONSchema } from 'class-validator-jsonschema';
  * DTO for email sender
  * Used to define the details for sending an email
  */
-export class EmailSenderDto {
+export class EmailDto {
   /**
    * The full name of the sender
    */

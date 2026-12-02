@@ -18,9 +18,9 @@ import {
   ValidateNested,
 } from 'class-validator';
 import { JSONSchema } from 'class-validator-jsonschema';
-import { EmailSenderDto } from '../sender/sender-email.dto';
-import { PushSenderDto } from '../sender/sender-push.dto';
-import { SmsSenderDto } from '../sender/sender-sms.dto';
+import { EmailDto } from '../sender/sender-email.dto';
+import { PushDto } from '../sender/sender-push.dto';
+import { SmsDto } from '../sender/sender-sms.dto';
 import { EmailReceiverDto } from '../receiver/receiver-email.dto';
 import { PushReceiverDto } from '../receiver/receiver-push.dto';
 import { SmsReceiverDto } from '../receiver/receiver-sms.dto';
@@ -28,9 +28,9 @@ import { SmsReceiverDto } from '../receiver/receiver-sms.dto';
 type SubTypes = { value: new () => object; name: string }[];
 
 const SENDER_TYPES: SubTypes = [
-  { value: EmailSenderDto, name: 'email' },
-  { value: PushSenderDto, name: 'push' },
-  { value: SmsSenderDto, name: 'sms' },
+  { value: EmailDto, name: 'email' },
+  { value: PushDto, name: 'push' },
+  { value: SmsDto, name: 'sms' },
 ];
 const RECEIVER_TYPES: SubTypes = [
   { value: EmailReceiverDto, name: 'email' },
@@ -95,7 +95,7 @@ export class NotificationSendRequestDto {
       'Sender details (type depends on integration: email, push, or SMS). `__type` picks the variant.',
     oneOf: discriminatedOneOf(SENDER_TYPES),
   })
-  sender!: EmailSenderDto | PushSenderDto | SmsSenderDto;
+  sender!: EmailDto | PushDto | SmsDto;
 
   /** Recipient details (type depends on integration: email, push, or SMS) */
   @IsNotEmpty()

@@ -114,21 +114,21 @@ Each entry links to a separate file containing the full code and details.
 
 ---
 
+### EmailDto
+**Description:** DTO for email sender Used to define the details for sending an email
+
+**Source:** `dtos/notification/sender/sender-email.dto.ts`
+
+**Details:** See [llm/dtos/emaildto.md](llm/dtos/emaildto.md)
+
+---
+
 ### EmailReceiverDto
 **Description:** DTO for email recipients Used to define the recipients of an email
 
 **Source:** `dtos/notification/receiver/receiver-email.dto.ts`
 
 **Details:** See [llm/dtos/emailreceiverdto.md](llm/dtos/emailreceiverdto.md)
-
----
-
-### EmailSenderDto
-**Description:** DTO for email sender Used to define the details for sending an email
-
-**Source:** `dtos/notification/sender/sender-email.dto.ts`
-
-**Details:** See [llm/dtos/emailsenderdto.md](llm/dtos/emailsenderdto.md)
 
 ---
 
@@ -555,21 +555,21 @@ Each entry links to a separate file containing the full code and details.
 
 ---
 
+### PushDto
+**Description:** DTO for push notification sender Used to define the details for sending a push notification
+
+**Source:** `dtos/notification/sender/sender-push.dto.ts`
+
+**Details:** See [llm/dtos/pushdto.md](llm/dtos/pushdto.md)
+
+---
+
 ### PushReceiverDto
 **Description:** DTO for push notification recipients Used to define the recipients of a push notification
 
 **Source:** `dtos/notification/receiver/receiver-push.dto.ts`
 
 **Details:** See [llm/dtos/pushreceiverdto.md](llm/dtos/pushreceiverdto.md)
-
----
-
-### PushSenderDto
-**Description:** DTO for push notification sender Used to define the details for sending a push notification
-
-**Source:** `dtos/notification/sender/sender-push.dto.ts`
-
-**Details:** See [llm/dtos/pushsenderdto.md](llm/dtos/pushsenderdto.md)
 
 ---
 
@@ -591,21 +591,21 @@ Each entry links to a separate file containing the full code and details.
 
 ---
 
+### SmsDto
+**Description:** DTO for SMS sender Used to define the details for sending an SMS message
+
+**Source:** `dtos/notification/sender/sender-sms.dto.ts`
+
+**Details:** See [llm/dtos/smsdto.md](llm/dtos/smsdto.md)
+
+---
+
 ### SmsReceiverDto
 **Description:** DTO for SMS recipients Used to define the recipients of an SMS message
 
 **Source:** `dtos/notification/receiver/receiver-sms.dto.ts`
 
 **Details:** See [llm/dtos/smsreceiverdto.md](llm/dtos/smsreceiverdto.md)
-
----
-
-### SmsSenderDto
-**Description:** DTO for SMS sender Used to define the details for sending an SMS message
-
-**Source:** `dtos/notification/sender/sender-sms.dto.ts`
-
-**Details:** See [llm/dtos/smssenderdto.md](llm/dtos/smssenderdto.md)
 
 ---
 
@@ -1035,21 +1035,21 @@ Each entry links to a separate file containing the full code and details.
 
 ---
 
+### validateEmailDto
+**Description:** Validates a EmailDto object using class-validator decorators.
+
+**Source:** `validators/sender-email-validator.ts`
+
+**Details:** See [llm/validators/validateemaildto.md](llm/validators/validateemaildto.md)
+
+---
+
 ### validateEmailReceiverDto
 **Description:** Validates a EmailReceiverDto object using class-validator decorators.
 
 **Source:** `validators/receiver-email-validator.ts`
 
 **Details:** See [llm/validators/validateemailreceiverdto.md](llm/validators/validateemailreceiverdto.md)
-
----
-
-### validateEmailSenderDto
-**Description:** Validates a EmailSenderDto object using class-validator decorators.
-
-**Source:** `validators/sender-email-validator.ts`
-
-**Details:** See [llm/validators/validateemailsenderdto.md](llm/validators/validateemailsenderdto.md)
 
 ---
 
@@ -1332,6 +1332,15 @@ Each entry links to a separate file containing the full code and details.
 
 ---
 
+### validatePushDto
+**Description:** Validates a PushDto object using class-validator decorators.
+
+**Source:** `validators/sender-push-validator.ts`
+
+**Details:** See [llm/validators/validatepushdto.md](llm/validators/validatepushdto.md)
+
+---
+
 ### validatePushReceiverDto
 **Description:** Validates a PushReceiverDto object using class-validator decorators.
 
@@ -1341,12 +1350,12 @@ Each entry links to a separate file containing the full code and details.
 
 ---
 
-### validatePushSenderDto
-**Description:** Validates a PushSenderDto object using class-validator decorators.
+### validateSmsDto
+**Description:** Validates a SmsDto object using class-validator decorators.
 
-**Source:** `validators/sender-push-validator.ts`
+**Source:** `validators/sender-sms-validator.ts`
 
-**Details:** See [llm/validators/validatepushsenderdto.md](llm/validators/validatepushsenderdto.md)
+**Details:** See [llm/validators/validatesmsdto.md](llm/validators/validatesmsdto.md)
 
 ---
 
@@ -1356,15 +1365,6 @@ Each entry links to a separate file containing the full code and details.
 **Source:** `validators/receiver-sms-validator.ts`
 
 **Details:** See [llm/validators/validatesmsreceiverdto.md](llm/validators/validatesmsreceiverdto.md)
-
----
-
-### validateSmsSenderDto
-**Description:** Validates a SmsSenderDto object using class-validator decorators.
-
-**Source:** `validators/sender-sms-validator.ts`
-
-**Details:** See [llm/validators/validatesmssenderdto.md](llm/validators/validatesmssenderdto.md)
 
 ---
 
