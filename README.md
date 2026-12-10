@@ -60,7 +60,7 @@ DTOs define the shape of data that is exchanged between different parts of the s
 - `country.dto.ts`: Represents country metadata (name, ISO code, Europe flag).
 - `error-response.dto.ts`: Defines the structure for error responses.
 - `field.dto.ts`: Represents a generic field for forms or dynamic data.
-- `attribute-field.dto.ts`: Extends `FieldDto` with product-specific attributes (visibleInOrder, visibleInClientPanel, repeatableMin, repeatableMax).
+- `attribute-field.dto.ts`: Extends `FieldDto` with product-specific attributes (visibleInClientPanel, repeatableMin, repeatableMax).
 - `addon-field.dto.ts`: Extends `FieldDto` for seller-defined checkout fields.
 - `field-option.dto.ts`: Represents options for form fields (used for checkboxes, radioboxes, and selects).
 - `item-data.dto.ts`: Represents the data of a specific product item (IDs, attributes, dates, pricing).

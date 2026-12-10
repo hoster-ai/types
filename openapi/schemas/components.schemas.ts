@@ -311,11 +311,6 @@ export const ComponentsSchemas = {
         description:
           'The concrete field DTO (discriminated by its `type` literal).',
       },
-      visibleInOrder: {
-        type: 'boolean',
-        title: 'Visible In Order',
-        description: 'Whether the field is visible in order view.',
-      },
       visibleInClientPanel: {
         type: 'boolean',
         title: 'Visible In Client Panel',

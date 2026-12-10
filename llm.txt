@@ -34,7 +34,7 @@ Each entry links to a separate file containing the full code and details.
 ---
 
 ### AttributeFieldDto
-**Description:** Wraps a concrete field DTO (.field: AnyFieldDto) with product-attribute-specific options (visibleInOrder, visibleInClientPanel, repeatableMin/repeatableMax). Uses @AllOrNoneProperty and @MinLessOrEqualMaxProperty.
+**Description:** Wraps a concrete field DTO (.field: AnyFieldDto) with product-attribute-specific options (visibleInClientPanel, repeatableMin/repeatableMax). Uses @AllOrNoneProperty and @MinLessOrEqualMaxProperty.
 
 **Source:** `dtos/attribute-field.dto.ts`
 
