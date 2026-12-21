@@ -45,6 +45,8 @@ export enum EventsEnum {
   USER_ROLES_ADDED = 'user/roles/added',
   USER_ROLES_REMOVED = 'user/roles/deleted',
 
+  GROUP_ROLE_UPDATED = 'group-role/updated',
+
   MESSAGE_CREATED = 'message/created',
   MESSAGE_UPDATED = 'message/updated',
   MESSAGE_DELETED = 'message/deleted',

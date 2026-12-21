@@ -4167,6 +4167,7 @@ export const ComponentsSchemas = {
       'user/roles/updated',
       'user/roles/added',
       'user/roles/deleted',
+      'group-role/updated',
       'message/created',
       'message/updated',
       'message/deleted',
