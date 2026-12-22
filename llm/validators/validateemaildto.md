@@ -12,6 +12,7 @@
 import { validateSync, ValidationError } from 'class-validator';
 import { plainToInstance } from 'class-transformer';
 import { EmailDto } from '../dtos/notification/sender/sender-email.dto';
+import { STRICT_VALIDATION_OPTIONS } from './validation-options';
 
 /**
  * Validates a EmailDto object using class-validator decorators.
@@ -21,7 +22,7 @@ import { EmailDto } from '../dtos/notification/sender/sender-email.dto';
  */
 export function validateEmailDto(data: object): ValidationError[] {
   const dto = plainToInstance(EmailDto, data);
-  const errors = validateSync(dto);
+  const errors = validateSync(dto, STRICT_VALIDATION_OPTIONS);
 
   return errors;
 }
