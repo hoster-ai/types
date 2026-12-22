@@ -21,10 +21,9 @@ describe('AttributeFieldDto Validator', () => {
       expect(validateAttributeFieldDto(baseValidDto)).toHaveLength(0);
     });
 
-    it('should return no errors with optional visibleInOrder and visibleInClientPanel', () => {
+    it('should return no errors with optional visibleInClientPanel', () => {
       const dto = {
         ...baseValidDto,
-        visibleInOrder: true,
         visibleInClientPanel: false,
       };
       expect(validateAttributeFieldDto(dto)).toHaveLength(0);
@@ -71,12 +70,6 @@ describe('AttributeFieldDto Validator', () => {
   });
 
   describe('Invalid field values', () => {
-    it('should return error for non-boolean visibleInOrder', () => {
-      const dto = { ...baseValidDto, visibleInOrder: 'yes' };
-      const errors = validateAttributeFieldDto(dto);
-      expect(errors.some((e) => e.property === 'visibleInOrder')).toBe(true);
-    });
-
     it('should return error for non-boolean visibleInClientPanel', () => {
       const dto = { ...baseValidDto, visibleInClientPanel: 1 };
       const errors = validateAttributeFieldDto(dto);

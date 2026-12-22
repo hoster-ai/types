@@ -1,6 +1,6 @@
 # AttributeFieldDto
 
-**Description:** Wraps a concrete field DTO with product-attribute-specific options (visibleInOrder, visibleInClientPanel, repeatableMin/repeatableMax). The underlying field lives at .field (an AnyFieldDto discriminated by .field.type) and is validated by the validateAttributeFieldDto dispatcher. Uses @AllOrNoneProperty and @MinLessOrEqualMaxProperty.
+**Description:** Wraps a concrete field DTO with product-attribute-specific options (visibleInClientPanel, repeatableMin/repeatableMax). The underlying field lives at .field (an AnyFieldDto discriminated by .field.type) and is validated by the validateAttributeFieldDto dispatcher. Uses @AllOrNoneProperty and @MinLessOrEqualMaxProperty.
 
 **Source:** `dtos/attribute-field.dto.ts`
 
@@ -44,18 +44,6 @@ export class AttributeFieldDto {
     $ref: '#/components/schemas/AnyFieldDto',
   })
   field!: AnyFieldDto;
-
-  /**
-   * Indicates if the field is visible in orders.
-   */
-  @IsBoolean()
-  @IsOptional()
-  @JSONSchema({
-    title: 'Visible In Order',
-    description: 'Whether the field is visible in order view.',
-    type: 'boolean',
-  })
-  visibleInOrder?: boolean;
 
   /**
    * Indicates if the field is visible in client panel.

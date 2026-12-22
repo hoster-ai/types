@@ -35,18 +35,6 @@ export class AttributeFieldDto {
   field!: AnyFieldDto;
 
   /**
-   * Indicates if the field is visible in orders.
-   */
-  @IsBoolean()
-  @IsOptional()
-  @JSONSchema({
-    title: 'Visible In Order',
-    description: 'Whether the field is visible in order view.',
-    type: 'boolean',
-  })
-  visibleInOrder?: boolean;
-
-  /**
    * Indicates if the field is visible in client panel.
    */
   @IsBoolean()
